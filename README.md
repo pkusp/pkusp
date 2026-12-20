@@ -1,4 +1,13 @@
-## Hi there 👋
+### Hi, I'm Roc Shi
+
+AI researcher interested in large language models, agents, and multimodal generation.
+
+**Research Interests:** LLMs · Agents · Multimodal Generation
+
+[Personal Website](https://pkusp.github.io/) · [Email](mailto:pkusp@outlook.com) 
+
+---
+
 
 <!--
 **pkusp/pkusp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
